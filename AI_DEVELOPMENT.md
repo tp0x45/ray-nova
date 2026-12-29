@@ -1,0 +1,9 @@
+# AI-assisted development and provenance
+
+Ray Nova began with a Google Gemini prototype (v0.5.4) and evolved through human-directed iterations with OpenAI ChatGPT, including simulation fixes, procedural visuals, audio synthesis, arcade mechanics, tests, packaging and documentation. Human decisions, local playtesting, bug reports and acceptance feedback drove the project. The public preview is a personal software-engineering and educational experiment, not an assertion of autonomous production readiness or an official project of any AI provider.
+
+Project-authored code, text and procedural asset generators are intended for MIT distribution to the extent the maintainer holds rights. AI-assisted output may have uncertain copyright status and provenance; this is not a guarantee of exclusivity or absence of third-party claims. The maintainer must confirm rights to the initial prototype and subsequent contributions before publishing. No AI API, account, key, hosted model or online AI inference is needed to play.
+
+Uridium (1986) is acknowledged as design inspiration only. Ray Nova uses independently developed fictional craft, levels, rules and procedural rendering/audio; no copied commercial game asset is intentionally included. The fourth sector's public-facing name was changed to IRIDIUM PRIME to distinguish it from the inspiration. The old file name and internal level ID remain for overwrite compatibility. No affiliation with the original creators, publishers or AI providers is implied.
+
+Screenshots are generated using the actual renderer; staged states are identified as such. Do not describe AI concepts as screenshots or report unperformed tests as completed. Contributors should disclose significant AI-generated or AI-assisted changes and verify source rights, behavior and attribution.

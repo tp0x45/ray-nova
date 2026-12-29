@@ -1,0 +1,323 @@
+{
+  "id": "sector5_01_titanium",
+  "sector": 5,
+  "sector_name": "Asteroid Mining Armada",
+  "dreadnought_name": "TITANIUM",
+  "briefing": [
+    "SECTOR 5 // TITANIUM",
+    "Mining carrier: offset gates and heavy armor.",
+    "RWY-01 is near the LEFT end. Escape LEFT."
+  ],
+  "theme": {
+    "space_bg": [
+      7,
+      15,
+      15
+    ],
+    "planet_color": [
+      58,
+      103,
+      78
+    ],
+    "planet_rim": [
+      128,
+      191,
+      127
+    ],
+    "deck_primary": [
+      61,
+      77,
+      70
+    ],
+    "deck_secondary": [
+      38,
+      51,
+      47
+    ],
+    "deck_trim": [
+      130,
+      155,
+      130
+    ],
+    "wall_top": [
+      157,
+      182,
+      159
+    ],
+    "wall_side": [
+      77,
+      98,
+      82
+    ],
+    "accent": [
+      159,
+      222,
+      125
+    ]
+  },
+  "deck_length": 8800,
+  "runway": {
+    "x": 700,
+    "y": 375,
+    "width": 500,
+    "height": 96
+  },
+  "land_threshold_ratio": 0.3,
+  "walls": [
+    {
+      "x": 1600,
+      "y": 135,
+      "w": 112,
+      "h": 180,
+      "z_height": 42
+    },
+    {
+      "x": 1600,
+      "y": 438,
+      "w": 112,
+      "h": 177,
+      "z_height": 44
+    },
+    {
+      "x": 2350,
+      "y": 285,
+      "w": 140,
+      "h": 175,
+      "z_height": 46
+    },
+    {
+      "x": 3100,
+      "y": 135,
+      "w": 130,
+      "h": 190,
+      "z_height": 42
+    },
+    {
+      "x": 3100,
+      "y": 455,
+      "w": 130,
+      "h": 160,
+      "z_height": 44
+    },
+    {
+      "x": 3900,
+      "y": 185,
+      "w": 135,
+      "h": 175,
+      "z_height": 46
+    },
+    {
+      "x": 4650,
+      "y": 430,
+      "w": 140,
+      "h": 185,
+      "z_height": 42
+    },
+    {
+      "x": 5350,
+      "y": 135,
+      "w": 120,
+      "h": 182,
+      "z_height": 44
+    },
+    {
+      "x": 5350,
+      "y": 425,
+      "w": 120,
+      "h": 190,
+      "z_height": 46
+    },
+    {
+      "x": 6100,
+      "y": 275,
+      "w": 140,
+      "h": 220,
+      "z_height": 42
+    },
+    {
+      "x": 6900,
+      "y": 135,
+      "w": 120,
+      "h": 180,
+      "z_height": 44
+    },
+    {
+      "x": 6900,
+      "y": 445,
+      "w": 120,
+      "h": 170,
+      "z_height": 46
+    },
+    {
+      "x": 7650,
+      "y": 240,
+      "w": 140,
+      "h": 230,
+      "z_height": 42
+    },
+    {
+      "x": 8250,
+      "y": 135,
+      "w": 110,
+      "h": 170,
+      "z_height": 44
+    },
+    {
+      "x": 8250,
+      "y": 445,
+      "w": 110,
+      "h": 170,
+      "z_height": 46
+    }
+  ],
+  "surface_targets": [
+    {
+      "x": 400,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 400,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    },
+    {
+      "x": 2000,
+      "y": 375,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 2750,
+      "y": 220,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 2750,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 3500,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 3500,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    },
+    {
+      "x": 4250,
+      "y": 375,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    },
+    {
+      "x": 5000,
+      "y": 220,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 5000,
+      "y": 525,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 5750,
+      "y": 220,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 5750,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 6500,
+      "y": 375,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 7300,
+      "y": 220,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    },
+    {
+      "x": 7300,
+      "y": 525,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 7950,
+      "y": 220,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 7950,
+      "y": 525,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 8550,
+      "y": 375,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    }
+  ],
+  "mine_ports": [
+    {
+      "x": 2050,
+      "y": 375
+    },
+    {
+      "x": 3550,
+      "y": 375
+    },
+    {
+      "x": 5050,
+      "y": 375
+    },
+    {
+      "x": 6550,
+      "y": 375
+    },
+    {
+      "x": 8000,
+      "y": 375
+    }
+  ]
+}

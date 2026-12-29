@@ -1,0 +1,71 @@
+{
+  "id": "sector4_01_uridium_prime",
+  "sector": 4,
+  "sector_name": "The Iridium Core Armada",
+  "dreadnought_name": "IRIDIUM PRIME",
+  "briefing": [
+    "SECTOR IV // FLAGSHIP SUPER-DREADNOUGHT 'IRIDIUM PRIME'",
+    "Command citadel of the automated Mineral Armada. Maximum defense grid.",
+    "Destroy the cooling cores, overload the main reactor, and escape!"
+  ],
+  "theme": {
+    "space_bg": [10, 8, 22],
+    "planet_color": [68, 34, 112],
+    "planet_rim": [235, 195, 85],
+    "deck_primary": [52, 50, 68],
+    "deck_secondary": [36, 34, 48],
+    "deck_trim": [185, 155, 78],
+    "wall_top": [168, 158, 196],
+    "wall_side": [78, 70, 102],
+    "accent": [255, 215, 80]
+  },
+  "deck_length": 8400,
+  "runway": {
+    "x": 7400,
+    "y": 375,
+    "width": 500,
+    "height": 96
+  },
+  "land_threshold_ratio": 0.25,
+  "walls": [
+    {"x": 860, "y": 135, "w": 112, "h": 195, "z_height": 38},
+    {"x": 860, "y": 415, "w": 112, "h": 200, "z_height": 38},
+    {"x": 1520, "y": 220, "w": 132, "h": 290, "z_height": 42},
+    {"x": 2180, "y": 135, "w": 115, "h": 192, "z_height": 38},
+    {"x": 2180, "y": 412, "w": 115, "h": 203, "z_height": 38},
+    {"x": 2880, "y": 140, "w": 148, "h": 165, "z_height": 40},
+    {"x": 2880, "y": 445, "w": 148, "h": 170, "z_height": 40},
+    {"x": 3600, "y": 235, "w": 142, "h": 275, "z_height": 44},
+    {"x": 4360, "y": 135, "w": 112, "h": 195, "z_height": 38},
+    {"x": 4360, "y": 415, "w": 112, "h": 200, "z_height": 38},
+    {"x": 5120, "y": 220, "w": 142, "h": 285, "z_height": 42},
+    {"x": 5880, "y": 135, "w": 114, "h": 192, "z_height": 38},
+    {"x": 5880, "y": 412, "w": 114, "h": 203, "z_height": 38},
+    {"x": 6640, "y": 235, "w": 138, "h": 270, "z_height": 44}
+  ],
+  "surface_targets": [
+    {"x": 600, "y": 220, "kind": "turret", "hp": 2, "points": 450},
+    {"x": 600, "y": 520, "kind": "turret", "hp": 2, "points": 450},
+    {"x": 1200, "y": 200, "kind": "radar", "hp": 1, "points": 300},
+    {"x": 1200, "y": 540, "kind": "fuel", "hp": 1, "points": 250},
+    {"x": 1860, "y": 375, "kind": "core", "hp": 4, "points": 800},
+    {"x": 2540, "y": 210, "kind": "turret", "hp": 2, "points": 450},
+    {"x": 2540, "y": 530, "kind": "turret", "hp": 2, "points": 450},
+    {"x": 3260, "y": 250, "kind": "fuel", "hp": 1, "points": 250},
+    {"x": 3260, "y": 500, "kind": "radar", "hp": 1, "points": 300},
+    {"x": 4000, "y": 375, "kind": "core", "hp": 4, "points": 800},
+    {"x": 4760, "y": 210, "kind": "turret", "hp": 3, "points": 550},
+    {"x": 4760, "y": 530, "kind": "turret", "hp": 3, "points": 550},
+    {"x": 5520, "y": 375, "kind": "core", "hp": 4, "points": 800},
+    {"x": 6280, "y": 220, "kind": "turret", "hp": 3, "points": 550},
+    {"x": 6280, "y": 520, "kind": "turret", "hp": 3, "points": 550},
+    {"x": 7020, "y": 375, "kind": "core", "hp": 5, "points": 1000}
+  ],
+  "mine_ports": [
+    {"x": 1100, "y": 375},
+    {"x": 2420, "y": 375},
+    {"x": 3900, "y": 375},
+    {"x": 5380, "y": 375},
+    {"x": 6480, "y": 375}
+  ]
+}

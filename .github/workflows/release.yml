@@ -1,0 +1,87 @@
+name: Experimental native builds (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-22.04
+    env:
+      SDL_VIDEODRIVER: dummy
+      SDL_AUDIODRIVER: dummy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y espeak-ng
+      - run: python -m pip install -r requirements-build.txt
+      - run: python tools/release_check.py
+      - run: python capture_screenshots.py --out /tmp/ray-nova-screenshots
+      - run: PYTHON=python bash build.sh
+      - run: |
+          mkdir -p release
+          version=$(cat VERSION)
+          mkdir -p /tmp/ray-nova-linux/assets
+          cp dist/ray-nova install_desktop.sh README.md MANUAL.md LICENSE THIRD_PARTY_NOTICES.md /tmp/ray-nova-linux/
+          cp assets/ray-nova.{svg,png} /tmp/ray-nova-linux/assets/
+          tar -czf "release/RayNova-v${version}-Linux-x64.tar.gz" -C /tmp ray-nova-linux
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-release
+          path: release/*
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: radio-assets
+          path: assets/voices/*.wav
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: /tmp/ray-nova-screenshots
+  windows:
+    needs: linux
+    runs-on: windows-2022
+    env:
+      SDL_VIDEODRIVER: dummy
+      SDL_AUDIODRIVER: dummy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - uses: actions/download-artifact@v4
+        with:
+          name: radio-assets
+          path: assets/voices
+      - run: python -m pip install -r requirements-build.txt
+      - run: python tools/release_check.py
+      - run: ./build_windows.ps1 -Installer -UseBakedVoices
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-release
+          path: release/*
+          if-no-files-found: error
+  package:
+    needs: [linux, windows]
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: '*-release'
+          path: release
+          merge-multiple: true
+      - run: |
+          version=$(cat VERSION)
+          # Artifact only. No release publication or write permission.
+          git archive --format=zip --prefix=ray-nova/ -o "release/ray-nova-v${version}-source.zip" HEAD
+          (cd release && sha256sum *.zip *.tar.gz *.exe > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experimental-release-bundle
+          path: release/*
+          if-no-files-found: error

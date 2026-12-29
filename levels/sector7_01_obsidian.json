@@ -1,0 +1,379 @@
+{
+  "id": "sector7_01_obsidian",
+  "sector": 7,
+  "sector_name": "Military Launch Carrier",
+  "dreadnought_name": "OBSIDIAN",
+  "briefing": [
+    "SECTOR VII // MILITARY LAUNCH CARRIER OBSIDIAN",
+    "Split attack wings and armored escorts defend the carrier.",
+    "RWY-01 is near the LEFT edge. Escape LEFT."
+  ],
+  "theme": {
+    "space_bg": [
+      15,
+      9,
+      16
+    ],
+    "planet_color": [
+      95,
+      32,
+      48
+    ],
+    "planet_rim": [
+      225,
+      96,
+      100
+    ],
+    "deck_primary": [
+      54,
+      49,
+      59
+    ],
+    "deck_secondary": [
+      34,
+      31,
+      41
+    ],
+    "deck_trim": [
+      147,
+      110,
+      119
+    ],
+    "wall_top": [
+      164,
+      144,
+      153
+    ],
+    "wall_side": [
+      80,
+      64,
+      73
+    ],
+    "accent": [
+      242,
+      106,
+      96
+    ]
+  },
+  "deck_length": 9600,
+  "runway": {
+    "x": 480,
+    "y": 375,
+    "width": 500,
+    "height": 100
+  },
+  "land_threshold_ratio": 0.25,
+  "walls": [
+    {
+      "x": 1560,
+      "y": 135,
+      "w": 100,
+      "h": 140,
+      "z_height": 40
+    },
+    {
+      "x": 1660,
+      "y": 395,
+      "w": 124,
+      "h": 220,
+      "z_height": 44
+    },
+    {
+      "x": 2320,
+      "y": 135,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 2320,
+      "y": 450,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 3080,
+      "y": 248,
+      "w": 148,
+      "h": 254,
+      "z_height": 48
+    },
+    {
+      "x": 3840,
+      "y": 135,
+      "w": 124,
+      "h": 220,
+      "z_height": 42
+    },
+    {
+      "x": 3940,
+      "y": 480,
+      "w": 100,
+      "h": 135,
+      "z_height": 40
+    },
+    {
+      "x": 4600,
+      "y": 135,
+      "w": 100,
+      "h": 140,
+      "z_height": 40
+    },
+    {
+      "x": 4700,
+      "y": 395,
+      "w": 124,
+      "h": 220,
+      "z_height": 44
+    },
+    {
+      "x": 5360,
+      "y": 135,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 5360,
+      "y": 450,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 6120,
+      "y": 248,
+      "w": 148,
+      "h": 254,
+      "z_height": 48
+    },
+    {
+      "x": 6880,
+      "y": 135,
+      "w": 124,
+      "h": 220,
+      "z_height": 42
+    },
+    {
+      "x": 6980,
+      "y": 480,
+      "w": 100,
+      "h": 135,
+      "z_height": 40
+    },
+    {
+      "x": 7640,
+      "y": 135,
+      "w": 100,
+      "h": 140,
+      "z_height": 40
+    },
+    {
+      "x": 7740,
+      "y": 395,
+      "w": 124,
+      "h": 220,
+      "z_height": 44
+    },
+    {
+      "x": 8400,
+      "y": 135,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 8400,
+      "y": 450,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 9160,
+      "y": 248,
+      "w": 148,
+      "h": 254,
+      "z_height": 48
+    }
+  ],
+  "surface_targets": [
+    {
+      "x": 1220,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 1220,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    },
+    {
+      "x": 1980,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 1980,
+      "y": 525,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 2740,
+      "y": 255,
+      "kind": "core",
+      "hp": 4,
+      "points": 900
+    },
+    {
+      "x": 2740,
+      "y": 495,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 3500,
+      "y": 220,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    },
+    {
+      "x": 3500,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 4260,
+      "y": 220,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 4260,
+      "y": 525,
+      "kind": "core",
+      "hp": 4,
+      "points": 900
+    },
+    {
+      "x": 5020,
+      "y": 255,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 5020,
+      "y": 495,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    },
+    {
+      "x": 5780,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 5780,
+      "y": 525,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 6540,
+      "y": 220,
+      "kind": "core",
+      "hp": 4,
+      "points": 900
+    },
+    {
+      "x": 6540,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 7300,
+      "y": 255,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    },
+    {
+      "x": 7300,
+      "y": 495,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 8060,
+      "y": 220,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 8060,
+      "y": 525,
+      "kind": "core",
+      "hp": 4,
+      "points": 900
+    },
+    {
+      "x": 8820,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 8820,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    }
+  ],
+  "mine_ports": [
+    {
+      "x": 1450,
+      "y": 375
+    },
+    {
+      "x": 3000,
+      "y": 375
+    },
+    {
+      "x": 4550,
+      "y": 375
+    },
+    {
+      "x": 7650,
+      "y": 375
+    },
+    {
+      "x": 9100,
+      "y": 375
+    }
+  ]
+}

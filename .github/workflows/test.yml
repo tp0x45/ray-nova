@@ -1,0 +1,25 @@
+name: Ray Nova checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.13']
+    env:
+      SDL_VIDEODRIVER: dummy
+      SDL_AUDIODRIVER: dummy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -r requirements.txt
+      - run: python tools/release_check.py --full --capture-out /tmp/ray-nova-screenshots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots-python-${{ matrix.python-version }}
+          path: /tmp/ray-nova-screenshots

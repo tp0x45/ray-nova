@@ -1,0 +1,330 @@
+{
+  "id": "sector6_01_nexium",
+  "sector": 6,
+  "sector_name": "Deep Space Relay Fleet",
+  "dreadnought_name": "NEXIUM",
+  "briefing": [
+    "SECTOR 6 // NEXIUM",
+    "Relay carrier: staggered gates and antenna arrays.",
+    "RWY-01 is near the RIGHT end. Escape RIGHT."
+  ],
+  "theme": {
+    "space_bg": [
+      7,
+      13,
+      27
+    ],
+    "planet_color": [
+      45,
+      78,
+      135
+    ],
+    "planet_rim": [
+      126,
+      203,
+      241
+    ],
+    "deck_primary": [
+      57,
+      69,
+      89
+    ],
+    "deck_secondary": [
+      37,
+      46,
+      65
+    ],
+    "deck_trim": [
+      134,
+      157,
+      187
+    ],
+    "wall_top": [
+      172,
+      191,
+      218
+    ],
+    "wall_side": [
+      76,
+      98,
+      132
+    ],
+    "accent": [
+      121,
+      214,
+      241
+    ]
+  },
+  "deck_length": 9200,
+  "runway": {
+    "x": 8120,
+    "y": 375,
+    "width": 500,
+    "height": 96
+  },
+  "land_threshold_ratio": 0.27,
+  "walls": [
+    {
+      "x": 920,
+      "y": 135,
+      "w": 104,
+      "h": 180,
+      "z_height": 42
+    },
+    {
+      "x": 920,
+      "y": 450,
+      "w": 104,
+      "h": 165,
+      "z_height": 44
+    },
+    {
+      "x": 1680,
+      "y": 270,
+      "w": 128,
+      "h": 180,
+      "z_height": 46
+    },
+    {
+      "x": 2450,
+      "y": 135,
+      "w": 120,
+      "h": 170,
+      "z_height": 42
+    },
+    {
+      "x": 2450,
+      "y": 440,
+      "w": 120,
+      "h": 175,
+      "z_height": 44
+    },
+    {
+      "x": 3200,
+      "y": 185,
+      "w": 120,
+      "h": 205,
+      "z_height": 46
+    },
+    {
+      "x": 3950,
+      "y": 420,
+      "w": 140,
+      "h": 195,
+      "z_height": 42
+    },
+    {
+      "x": 4700,
+      "y": 135,
+      "w": 130,
+      "h": 180,
+      "z_height": 44
+    },
+    {
+      "x": 4700,
+      "y": 430,
+      "w": 130,
+      "h": 185,
+      "z_height": 46
+    },
+    {
+      "x": 5450,
+      "y": 275,
+      "w": 150,
+      "h": 180,
+      "z_height": 42
+    },
+    {
+      "x": 6200,
+      "y": 135,
+      "w": 110,
+      "h": 185,
+      "z_height": 44
+    },
+    {
+      "x": 6200,
+      "y": 435,
+      "w": 110,
+      "h": 180,
+      "z_height": 46
+    },
+    {
+      "x": 6950,
+      "y": 220,
+      "w": 135,
+      "h": 250,
+      "z_height": 42
+    },
+    {
+      "x": 7700,
+      "y": 135,
+      "w": 100,
+      "h": 155,
+      "z_height": 44
+    },
+    {
+      "x": 7700,
+      "y": 470,
+      "w": 100,
+      "h": 145,
+      "z_height": 46
+    }
+  ],
+  "surface_targets": [
+    {
+      "x": 570,
+      "y": 220,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 570,
+      "y": 525,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 1320,
+      "y": 220,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 1320,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 2050,
+      "y": 375,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 2820,
+      "y": 220,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    },
+    {
+      "x": 2820,
+      "y": 525,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 3550,
+      "y": 220,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 3550,
+      "y": 525,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 4320,
+      "y": 375,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 5070,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 5070,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    },
+    {
+      "x": 5820,
+      "y": 220,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    },
+    {
+      "x": 5820,
+      "y": 525,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 6550,
+      "y": 375,
+      "kind": "radar",
+      "hp": 2,
+      "points": 350
+    },
+    {
+      "x": 7350,
+      "y": 220,
+      "kind": "core",
+      "hp": 4,
+      "points": 850
+    },
+    {
+      "x": 7350,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 7900,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 500
+    },
+    {
+      "x": 7900,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 250
+    }
+  ],
+  "mine_ports": [
+    {
+      "x": 1350,
+      "y": 375
+    },
+    {
+      "x": 2800,
+      "y": 375
+    },
+    {
+      "x": 4350,
+      "y": 375
+    },
+    {
+      "x": 5800,
+      "y": 375
+    },
+    {
+      "x": 7350,
+      "y": 375
+    }
+  ]
+}

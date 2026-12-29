@@ -1,0 +1,60 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging & PyInstaller Build Artifacts
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Testing & Linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local Runtime Config / High Scores
+save_data.json
+
+# Generated distribution files
+release/
+
+# Local secrets, saves, logs, archives and generated assets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+*.exe
+*.AppImage
+assets/voices/
+assets/ray-nova.svg
+assets/ray-nova.png
+local/
+private/
+replays/

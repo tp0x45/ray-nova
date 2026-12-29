@@ -1,0 +1,397 @@
+{
+  "id": "sector8_01_nova_core",
+  "sector": 8,
+  "sector_name": "Central Orbital Fortress",
+  "dreadnought_name": "NOVA CORE",
+  "briefing": [
+    "SECTOR VIII // CENTRAL ORBITAL FORTRESS NOVA CORE",
+    "Final fortress: break the defense grid and overload the core.",
+    "RWY-01 is near the RIGHT edge. Escape RIGHT."
+  ],
+  "theme": {
+    "space_bg": [
+      12,
+      9,
+      26
+    ],
+    "planet_color": [
+      74,
+      43,
+      134
+    ],
+    "planet_rim": [
+      195,
+      151,
+      255
+    ],
+    "deck_primary": [
+      55,
+      52,
+      76
+    ],
+    "deck_secondary": [
+      33,
+      31,
+      48
+    ],
+    "deck_trim": [
+      159,
+      143,
+      190
+    ],
+    "wall_top": [
+      185,
+      167,
+      224
+    ],
+    "wall_side": [
+      87,
+      74,
+      121
+    ],
+    "accent": [
+      194,
+      147,
+      255
+    ]
+  },
+  "deck_length": 10000,
+  "runway": {
+    "x": 8900,
+    "y": 375,
+    "width": 500,
+    "height": 100
+  },
+  "land_threshold_ratio": 0.23,
+  "walls": [
+    {
+      "x": 910,
+      "y": 135,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 910,
+      "y": 450,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 1670,
+      "y": 248,
+      "w": 148,
+      "h": 254,
+      "z_height": 48
+    },
+    {
+      "x": 2430,
+      "y": 135,
+      "w": 124,
+      "h": 220,
+      "z_height": 42
+    },
+    {
+      "x": 2530,
+      "y": 480,
+      "w": 100,
+      "h": 135,
+      "z_height": 40
+    },
+    {
+      "x": 3190,
+      "y": 135,
+      "w": 100,
+      "h": 140,
+      "z_height": 40
+    },
+    {
+      "x": 3290,
+      "y": 395,
+      "w": 124,
+      "h": 220,
+      "z_height": 44
+    },
+    {
+      "x": 3950,
+      "y": 135,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 3950,
+      "y": 450,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 4710,
+      "y": 248,
+      "w": 148,
+      "h": 254,
+      "z_height": 48
+    },
+    {
+      "x": 5470,
+      "y": 135,
+      "w": 124,
+      "h": 220,
+      "z_height": 42
+    },
+    {
+      "x": 5570,
+      "y": 480,
+      "w": 100,
+      "h": 135,
+      "z_height": 40
+    },
+    {
+      "x": 6230,
+      "y": 135,
+      "w": 100,
+      "h": 140,
+      "z_height": 40
+    },
+    {
+      "x": 6330,
+      "y": 395,
+      "w": 124,
+      "h": 220,
+      "z_height": 44
+    },
+    {
+      "x": 6990,
+      "y": 135,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 6990,
+      "y": 450,
+      "w": 116,
+      "h": 165,
+      "z_height": 46
+    },
+    {
+      "x": 7750,
+      "y": 248,
+      "w": 148,
+      "h": 254,
+      "z_height": 48
+    },
+    {
+      "x": 8510,
+      "y": 135,
+      "w": 124,
+      "h": 220,
+      "z_height": 42
+    },
+    {
+      "x": 8610,
+      "y": 480,
+      "w": 100,
+      "h": 135,
+      "z_height": 40
+    }
+  ],
+  "surface_targets": [
+    {
+      "x": 570,
+      "y": 220,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 570,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 1330,
+      "y": 255,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 1330,
+      "y": 495,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 2090,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 2090,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    },
+    {
+      "x": 2850,
+      "y": 220,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 2850,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 3610,
+      "y": 255,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 3610,
+      "y": 495,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 4370,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 4370,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    },
+    {
+      "x": 5130,
+      "y": 220,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 5130,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 5890,
+      "y": 255,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 5890,
+      "y": 495,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 6650,
+      "y": 220,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 6650,
+      "y": 525,
+      "kind": "fuel",
+      "hp": 1,
+      "points": 300
+    },
+    {
+      "x": 7410,
+      "y": 220,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 7410,
+      "y": 525,
+      "kind": "turret",
+      "hp": 3,
+      "points": 550
+    },
+    {
+      "x": 8170,
+      "y": 255,
+      "kind": "radar",
+      "hp": 2,
+      "points": 400
+    },
+    {
+      "x": 8170,
+      "y": 495,
+      "kind": "core",
+      "hp": 5,
+      "points": 1100
+    },
+    {
+      "x": 8760,
+      "y": 220,
+      "kind": "core",
+      "hp": 5,
+      "points": 1200
+    },
+    {
+      "x": 8760,
+      "y": 525,
+      "kind": "core",
+      "hp": 5,
+      "points": 1200
+    }
+  ],
+  "mine_ports": [
+    {
+      "x": 800,
+      "y": 375
+    },
+    {
+      "x": 2300,
+      "y": 375
+    },
+    {
+      "x": 3800,
+      "y": 375
+    },
+    {
+      "x": 5300,
+      "y": 375
+    },
+    {
+      "x": 6800,
+      "y": 375
+    },
+    {
+      "x": 8300,
+      "y": 375
+    }
+  ]
+}
