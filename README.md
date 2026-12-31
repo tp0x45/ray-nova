@@ -6,6 +6,10 @@
 
 [Manual](MANUAL.md) · [In-engine gallery](docs/screenshots/GALLERY.md) · [Changelog](CHANGELOG.md) · [Release notes](RELEASE_NOTES.md)
 
+![Ray Nova - volumetric oblique 3D](docs/screenshots/32_volumetric_oblique.png)
+
+*In-engine capture from v0.9.1.*
+
 ## About this project
 
 Ray Nova is a personal experiment in human-directed, generative-AI-assisted game development, inspired by the deck-skimming gameplay of *Uridium* (1986) and the aesthetics of classic 8-bit and 16-bit space shooters. It grew from an initial Google Gemini prototype through iterative development with OpenAI ChatGPT, human design decisions, playtesting and review. The goal is to explore software rendering, arcade simulation, procedural geometry, sound synthesis and practical AI-assisted software engineering.
@@ -21,6 +25,22 @@ It is an independent game, not a remake or official sequel. The original game is
 - Landing, reactor synchronization and timed escape; repeatable arcade campaign loops.
 - Procedurally synthesized music and stereo effects, optional local radio speech or chime fallback, independent mixer controls.
 - Local top-ten leaderboard, attract demo, quick retry and experimental two-controller support.
+
+## Screenshots
+
+| Classic 2.5D combat | Oblique 3D co-op |
+|---|---|
+| ![Classic combat](docs/screenshots/02_classic_25d_combat.png) | ![Oblique co-op](docs/screenshots/03_oblique_3d_2p_coop.png) |
+
+In-engine captures from v0.9.1 (1920x1080).
+
+See the [full gallery](docs/screenshots/GALLERY.md)
+and [capture index](docs/screenshots/README.md)
+for additional scenes. New captures can be generated
+with `python capture_screenshots.py`.
+
+Captures use staged in-engine scenes and do not constitute
+full playthrough or performance validation.
 
 ## Quick start — source edition
 
@@ -70,10 +90,6 @@ Use a graphical 64-bit Raspberry Pi OS on a Pi 4/5 and a compatible Python/pygam
 
 See the [pilot manual](MANUAL.md) for co-op and gamepad mappings. Collect purple EMP capsules by flying through them: the effect is immediate, not a stored weapon. When LAND NOW appears, slow onto the runway, release Fire, then press Fire near the center of the synchronization bar. Follow the indicated escape direction before the countdown expires.
 
-## Screenshots
-
-[Actual renderer gallery](docs/screenshots/GALLERY.md) and [capture index](docs/screenshots/README.md). The clean source package deliberately omits obsolete v0.5.4 images. Generate current captures with `python capture_screenshots.py` after installing pygame-ce. Captures are staged in-engine scenes, not proof of full playthrough or measured performance.
-
 ## Tests and development
 
 ```bash
@@ -81,7 +97,7 @@ python tools/release_check.py
 python tools/release_check.py --full
 ```
 
-Preparation result: 63 tests passed and seven SDL tests were skipped (pygame-ce unavailable). The standard gate runs source checks and regression tests; `--full` additionally requires pygame, executes headless smoke/capture checks and validates output. Real-window graphics, audio, physical pads, complete campaign balance and platform installs still require practical testing. GitHub workflows are manual only; no push, PR or tag starts a build.
+**Validation result (29 December 2026): all 70 automated tests passed, including SDL tests, on Linux Mint with Python 3.12.3, pygame-ce 2.5.9 and SDL 2.32.10. The full headless release gate passed successfully.** The standard gate runs source checks and regression tests; `--full` additionally requires pygame, executes headless smoke/capture checks and validates output. Real-window graphics, audio, physical pads, complete campaign balance and platform installs still require practical testing. GitHub workflows are manual only; no push, PR or tag starts a build.
 
 | Guide | Purpose |
 |---|---|
